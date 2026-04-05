@@ -20,6 +20,9 @@ font-size: 16px;
 font-weight: 600;
 cursor: pointer;
 }
+.navbar-menu-container{
+  display: none;
+}
 .primary-button{
   padding: 14px 20px;
   background-color: white;
@@ -107,4 +110,307 @@ max-width: 700px;
 }
 .secondary-button:hover{
   background-color: #e48f0f;
+}
+.about-section-container{
+  margin-top: 320px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.about-background-image-container{
+  position: absolute;
+  left:-150px;
+  z-index:-2;
+}
+.about-section-image-container{
+  width: 900px;
+  margin-right: 16px;
+}
+.about-section-text-container{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+.primary-subheading{
+  font-weight: 700;
+  color: #fe9e0d;
+  font-size: 18.4px;
+}
+.about-buttons-container{
+  margin-top: 32px;
+  display: flex;
+}
+.watch-video{
+  margin-left: 39px;
+  background-color: transparent;
+  outline: none;
+  border: none;
+  border-radius: 80px;
+  font-size: 17.6px;
+  cursor: pointer;
+  font-weight: 600;
+  color:#484844;
+  transition: 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.watch-video svg{
+  font-size: 48px;
+  margin-right: 16px;
+ 
+}
+.work-section-container{
+  margin-top: 240px;
+}
+.work-section-top p{
+  text-align: center;
+  max-width: 600px !important;
+}
+.work-section-top h1{
+  max-width: 700px !important;
+}
+.work-section-top{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.work-section-info{
+  width: 290px;
+  min-height: 350px;
+  background-color: white;
+  padding:16px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border-radius: 16px;
+  color: #505050;
+  margin: 16px 32px;
+}
+.work-section-info h2{
+  margin: 16px 0px ;
+}
+.work-section-bottom{
+  margin-top: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.work-section-info p{
+  font-weight: 600;
+  list-style: none;
+  margin-top: 10px;
+}
+
+.testimonials-section-bottom{
+  margin: 32px auto;
+  background-color: white;
+  padding: 24px 32px;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  max-width: 750px;
+  border-radius: 32px;
+  flex-direction: column;
+  text-align: center;
+}
+.testimonials-section-bottom p{
+  font-weight: 700;
+  color: #515151;
+  max-width: 500px;
+  font-size: 17.6px;
+  margin: 32px 0px;
+ 
+}
+.testimonials-star svg{
+  margin: 0px 4px;
+  font-size: 24px;
+  color: #fe9e0d;
+
+}
+.testimonials-section-bottom h2{
+  margin-top: 24px;
+}
+.contact-section-wrapper{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin: 96px 0px;
+}
+.contact-section-info{
+  background-color: white;
+  max-width: 700px;
+  width: 100%;
+  margin-top: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  border-radius: 80px;
+}
+.contact-section-info input{
+  height: 100%;
+  border: none;
+  outline: none;
+  font-size: 20.8px;
+  padding: 8px 16px;
+}
+.footer-section-wrapper{
+  margin: 96px 0px;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 160px;
+}
+.footer-logo{
+  max-width: 110px;
+}
+.footer-icons{
+  margin-top: 40px;
+  cursor: pointer;
+}
+.footer-icons svg{
+  font-size: 24px;
+  margin-right: 20px;
+  color: #585858;
+}
+.footer-section-two{
+  display: flex;
+  justify-content: end;
+}
+.footer-section-col{
+  display: flex;
+  flex-direction: column;
+  min-width: 190px;
+}
+.footer-section-col span{
+  margin: 4px 0px;
+  font-weight: 600;
+  color: #4c4c4c;
+  cursor: pointer;
+}
+
+@media(max-width:1000px){
+  .nav-link-container a{
+    margin-right: 16px;
+    font-size: 16px;
+  }
+  .primary-button{
+    font-size: 16px;
+  }
+  .home-banner-image-container{
+    max-width: 600px;
+  }
+}
+@media(max-width:800px){
+  .nav-logo-container{
+    max-width: 140px;
+  }
+  .nav-link-container{
+    display: none;
+  }
+  .navbar-menu-container{
+    display: flex;
+  }
+  .home-banner-image-container{
+    max-width: 450px;
+  }
+  .home-banner-container,
+  .about-section-container{
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: center;
+  }
+  .about-section-container{
+    flex-direction: column;
+  }
+  .home-image-section,
+  .about-section-image-container{
+    width: 100%;
+    max-width: 400px;
+  }
+  .primary-heading{
+    text-align: center;
+    max-width: 90%;
+  }
+  .primary-text{
+    text-align: center;
+    max-width: 80%;
+  }
+  .home-text-section,
+  .about-section-text-container{
+    justify-content: center;
+    align-items: center;
+    margin-top: 64px;
+  }
+  .secondary-button{
+    font-size: 16px;
+    padding: 12.8px 32px;
+    cursor: pointer;
+  }
+  .about-section-container{
+    margin-top: 80px !important;
+  }
+  .about-buttons-container{
+    justify-content: center;
+    flex-direction: column;
+  }
+  .primary-subheading{
+    text-align: center;
+  }
+  .watch-video{
+    margin-left: 0px !important;
+    margin-top: 16px;
+    font-size: 16px !important;
+  }
+  .watch-video svg{
+    margin-right: 8px !important;
+  }
+  .about-section-image-container{
+    margin-right: 16px !important;
+  }
+  .about-section-container{
+    margin-top: 80px !important;
+  }
+  .work-section-bottom{
+    margin-top: 16px !important;
+  }
+  .contact-section-info{
+    padding: 8px !important;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px !important;
+  }
+  .contact-section-info input{
+    font-size: 16px !important;
+    max-width: 100%;
+    padding: 8px 16px !important;
+    margin-bottom: 12.8px !important;
+    text-align: center;
+  }
+  .footer-section-wrapper{
+    flex-direction: column;
+  }
+  .footer-section-two{
+    flex-direction: column;
+    margin-top: 32px;
+  }
+  .footer-section-col{
+    margin: 16px 0px;
+  }
+  .App{
+    max-width: 95vw;
+  }
+}
+@media(max-width:600px){
+  .home-banner-image-container,
+  .about-background-image-container{
+    display: none;
+  }
 }

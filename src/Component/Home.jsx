@@ -6,7 +6,7 @@ import { IoArrowRedoSharp } from "react-icons/io5";
 
 const Home = () => {
   return (
-    <div className='home-container'>
+    <div className='home-container' id='home'>
       <Navbar/>
       <div className='home-banner-container'>
         <div className='home-banner-image-container'>

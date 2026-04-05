@@ -1,21 +1,79 @@
-import React from 'react'
+import React,{useState} from 'react'
 import {Link} from 'react-scroll'
 import { FaCartShopping } from "react-icons/fa6";
 import logo from '../assets/Logo.svg'
+import { GiHamburgerMenu } from "react-icons/gi";
+import Box from '@mui/material/Box';
+import Drawer from '@mui/material/Drawer';
+import List   from '@mui/material/List';
+import Divider from '@mui/material/Divider';
+import ListItem from '@mui/material/ListItem';
+import ListItemButton from '@mui/material/ListItemButton';
+import ListItemText from '@mui/material/ListItemText';
+import ListItemIcon from '@mui/material/ListItemIcon';
+import HomeIcon from '@mui/icons-material/Home';
+import InfoIcon from '@mui/icons-material/Info';
+import CommentRounded from "@mui/icons-material/CommentRounded";
+import PhoneRounded from '@mui/icons-material/PhoneRounded';
+import ShoppingCartRoundedIcon from '@mui/icons-material/ShoppingCartRounded';
 
 
 const Navbar = () => {
+  let [openMenu,setOpenMenu] = useState(false);
+
+  let menuOption=[
+    {
+      text:"Home",
+      icon:<HomeIcon/>
+    },{
+      text:"About",
+      icon:<InfoIcon/>
+    },
+    {
+      text:"Testimonials",
+      icon:<CommentRounded/>
+    },
+    {
+      text:"Contact",
+      icon:<PhoneRounded/>
+    },{
+      text:"Cart",
+      icon:<ShoppingCartRoundedIcon/>
+    }
+  ]
   return (
     <nav >
       <div className='nav-logo-container'><img src={logo} alt="logo" /></div>
       <div className='nav-link-container'>
-        <Link>Home</Link>
-        <Link>About</Link>
-        <Link>Testimonial</Link>
-        <Link>Contact</Link>
+        <Link to={"home"} smooth duration={1000}>Home</Link>
+        <Link to={"about"} smooth duration={1000}>About</Link>
+        <Link to={"testimonials"} smooth duration={1000}>Testimonial</Link>
+        <Link to={"contact"} smooth duration={1000}>Contact</Link>
         <Link><FaCartShopping className='cart' /></Link>
-        <button className='primary-button'>Booking Now</button>
+        <button className='primary-button' id={"contact"} smooth duration={1000}>Booking Now</button>
       </div>
+      <div className='navbar-menu-container'>
+        <GiHamburgerMenu  onClick={()=>setOpenMenu(true)}/>
+      </div>
+      <Drawer open={openMenu} onClose={()=>setOpenMenu(false)} anchor='right'>
+        <Box sx={{width:300}} role="presentation" onClick={()=>setOpenMenu(false)} onKeyDown={()=>setOpenMenu(false)}>
+          <List >
+            {menuOption.map((item)=>{
+              return <List to={item.link} smooth={true} duration={1000}>
+                <ListItem>
+                  <ListItemButton>
+                    <ListItemIcon>{item.icon}</ListItemIcon>
+                    <ListItemText>
+                      {item.text}
+                    </ListItemText>
+                  </ListItemButton>
+                </ListItem>
+              </List>
+            })}
+          </List>
+        </Box>
+        <Divider/>
+      </Drawer>
     </nav>
   )
 }

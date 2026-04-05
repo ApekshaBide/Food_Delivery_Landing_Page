@@ -1,9 +1,15 @@
 import React from 'react'
+import { GoFileSubmodule } from "react-icons/go";
 
 const Contact = () => {
   return (
-    <div>
-      <h1>Contact</h1>
+    <div className='contact-section-wrapper' id='contact'>
+      <h1 className='primary-heading'>Have Question In Mind?</h1>
+      <h1 className='primary-heading'>Let Us Help You</h1>
+      <div className='contact-section-info'>
+        <input type="text" placeholder='yourmail@gmail.com' />
+        <button className='secondary-button'>Submit <GoFileSubmodule /></button>
+      </div>
     </div>
   )
 }
